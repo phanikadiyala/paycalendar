@@ -1,0 +1,10 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, Roboto, sans-serif;
+  background: #ffffff;
+  color: #0b1c3d;
+}
